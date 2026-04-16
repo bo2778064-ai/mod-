@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="areabooks"
+version="${file.jarVersion}"
+displayName="Area Books"
+authors="Codex"
+description='''
+Adds Excavation (3x3x3, 5x5x5, 7x7x7 by level) and Spawner Touch enchantments.
+'''
+
+[[dependencies.areabooks]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.areabooks]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
