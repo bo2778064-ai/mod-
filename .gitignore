@@ -1,0 +1,6 @@
+.gradle/
+build/
+run/
+*.zip
+
+gradle/wrapper/gradle-wrapper.jar
